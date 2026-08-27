@@ -1,0 +1,152 @@
+<!-- ==========================================================================
+     RuleBot Modern Responsive Left Sidebar Navigation Panel
+     ========================================================================== -->
+
+<!-- Mobile Backdrop Overlay -->
+<div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
+
+<!-- Sidebar Container -->
+<aside class="app-sidebar" id="app-sidebar" aria-label="Main Navigation">
+    <!-- Sidebar Header -->
+    <div class="sidebar-header">
+        <div class="sidebar-brand">
+            <div class="sidebar-brand-avatar">
+                <img src="{{ url_for('static', filename='img/bot-avatar.svg') }}" alt="RuleBot Logo" class="brand-avatar-img">
+                <span class="status-dot online" title="Status: Online"></span>
+            </div>
+            <div class="sidebar-brand-text">
+                <h2 class="brand-title">RuleBot</h2>
+                <span class="brand-subtitle">Rule-Based + NLP</span>
+            </div>
+        </div>
+        <!-- Collapse/Expand Toggle Button (Desktop) -->
+        <button class="sidebar-toggle-btn" id="sidebar-toggle-btn" title="Toggle Sidebar (Ctrl+B)" aria-label="Toggle Sidebar">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+    </div>
+
+    <!-- Quick Action: New Chat Button -->
+    <div class="sidebar-action-wrapper">
+        <button class="sidebar-new-chat-btn" id="sidebar-new-chat-btn" data-tooltip="Start New Chat">
+            <i class="fa-solid fa-plus"></i>
+            <span class="btn-text">New Chat</span>
+            <kbd class="shortcut-badge">Ctrl+N</kbd>
+        </button>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="sidebar-search-wrapper">
+        <div class="sidebar-search-box">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" id="sidebar-search-input" placeholder="Search chats or rules..." aria-label="Search navigation">
+        </div>
+    </div>
+
+    <!-- Navigation Menu -->
+    <div class="sidebar-nav-container">
+        <nav class="sidebar-nav">
+            <ul class="nav-list" id="sidebar-nav-list">
+                <!-- 1. Dashboard -->
+                <li class="nav-item">
+                    <a href="#dashboard" class="nav-link active" data-menu="dashboard" data-tooltip="Dashboard">
+                        <span class="nav-icon"><i class="fa-solid fa-gauge-high"></i></span>
+                        <span class="nav-label">Dashboard</span>
+                    </a>
+                </li>
+
+                <!-- 2. New Chat -->
+                <li class="nav-item">
+                    <a href="#new-chat" class="nav-link" data-menu="new_chat" data-tooltip="New Chat">
+                        <span class="nav-icon"><i class="fa-solid fa-comment-dots"></i></span>
+                        <span class="nav-label">New Chat</span>
+                        <span class="nav-badge new-badge">New</span>
+                    </a>
+                </li>
+
+                <!-- 3. Chat History -->
+                <li class="nav-item">
+                    <a href="#history" class="nav-link" data-menu="history" data-tooltip="Chat History">
+                        <span class="nav-icon"><i class="fa-solid fa-clock-rotate-left"></i></span>
+                        <span class="nav-label">Chat History</span>
+                        <span class="nav-badge count-badge" id="history-count-badge">0</span>
+                    </a>
+                </li>
+
+                <!-- 4. Saved Responses -->
+                <li class="nav-item">
+                    <a href="#saved" class="nav-link" data-menu="saved" data-tooltip="Saved Responses">
+                        <span class="nav-icon"><i class="fa-solid fa-bookmark"></i></span>
+                        <span class="nav-label">Saved Responses</span>
+                    </a>
+                </li>
+
+                <!-- 5. Knowledge Base -->
+                <li class="nav-item">
+                    <a href="#knowledge-base" class="nav-link" data-menu="knowledge" data-tooltip="Knowledge Base (Ctrl+K)">
+                        <span class="nav-icon"><i class="fa-solid fa-book-bookmark"></i></span>
+                        <span class="nav-label">Knowledge Base</span>
+                        <span class="nav-badge info-badge">40+</span>
+                    </a>
+                </li>
+
+                <!-- 6. Analytics -->
+                <li class="nav-item">
+                    <a href="#analytics" class="nav-link" data-menu="analytics" data-tooltip="Analytics & Stats">
+                        <span class="nav-icon"><i class="fa-solid fa-chart-pie"></i></span>
+                        <span class="nav-label">Analytics</span>
+                        <span class="nav-badge pulse-badge">Live</span>
+                    </a>
+                </li>
+
+                <!-- Section Divider -->
+                <li class="nav-divider"></li>
+
+                <!-- 7. Settings -->
+                <li class="nav-item">
+                    <a href="#settings" class="nav-link" data-menu="settings" data-tooltip="Settings & Export">
+                        <span class="nav-icon"><i class="fa-solid fa-gear"></i></span>
+                        <span class="nav-label">Settings</span>
+                    </a>
+                </li>
+
+                <!-- 8. Help & Support -->
+                <li class="nav-item">
+                    <a href="#help" class="nav-link" data-menu="help" data-tooltip="Help & Documentation">
+                        <span class="nav-icon"><i class="fa-solid fa-circle-question"></i></span>
+                        <span class="nav-label">Help & Support</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Sidebar Bottom: Theme Switcher & User Profile -->
+    <div class="sidebar-footer">
+        <!-- Dark / Light Mode Row -->
+        <div class="sidebar-theme-row">
+            <div class="theme-label-group">
+                <i class="fa-solid fa-moon theme-icon" id="sidebar-theme-icon"></i>
+                <span class="theme-text">Dark Theme</span>
+            </div>
+            <label class="theme-switch" for="sidebar-theme-checkbox" title="Toggle Theme">
+                <input type="checkbox" id="sidebar-theme-checkbox">
+                <span class="switch-slider"></span>
+            </label>
+        </div>
+
+        <!-- User Profile Card -->
+        <div class="sidebar-user-card" id="sidebar-user-card">
+            <div class="user-avatar-wrapper">
+                <div class="user-avatar-img">AR</div>
+                <span class="user-status-dot online"></span>
+            </div>
+            <div class="user-details">
+                <span class="user-name" id="user-display-name">Alex Rivers</span>
+                <span class="user-role">Developer / Student</span>
+            </div>
+            <button class="user-action-btn" id="sidebar-logout-btn" title="Sign Out / Switch Profile">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </button>
+        </div>
+    </div>
+</aside>

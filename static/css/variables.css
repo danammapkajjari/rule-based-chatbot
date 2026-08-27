@@ -1,0 +1,134 @@
+/* ==========================================================================
+   Design Tokens & Color Palette (Light & Dark Themes)
+   ========================================================================== */
+
+:root {
+    /* Brand Colors */
+    --primary: #4f46e5;
+    --primary-hover: #4338ca;
+    --primary-light: #e0e7ff;
+    --primary-glow: rgba(79, 70, 229, 0.25);
+    --accent: #06b6d4;
+    --accent-hover: #0891b2;
+    --accent-light: #cffafe;
+    
+    /* Semantic Colors */
+    --success: #10b981;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --info: #3b82f6;
+
+    /* Transition Speeds */
+    --transition-fast: 0.15s ease;
+    --transition-normal: 0.25s ease;
+    --transition-slow: 0.4s ease;
+
+    /* Border Radii */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+    --radius-xl: 24px;
+    --radius-full: 9999px;
+}
+
+/* Light Theme */
+:root[data-theme="light"] {
+    --bg-main: #f8fafc;
+    --bg-surface: #ffffff;
+    --bg-surface-elevated: #f1f5f9;
+    --bg-surface-translucent: rgba(255, 255, 255, 0.85);
+
+    --header-bg: linear-gradient(135deg, #4f46e5 0%, #3b82f6 50%, #06b6d4 100%);
+    --header-text: #ffffff;
+
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #94a3b8;
+    --text-inverse: #ffffff;
+
+    --border-subtle: #e2e8f0;
+    --border-strong: #cbd5e1;
+
+    --bot-bubble-bg: #f1f5f9;
+    --bot-bubble-text: #0f172a;
+    --bot-bubble-border: #e2e8f0;
+
+    --user-bubble-bg: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%);
+    --user-bubble-text: #ffffff;
+
+    --input-bg: #ffffff;
+    --input-border: #cbd5e1;
+    --input-focus-border: #4f46e5;
+
+    --code-bg: #1e293b;
+    --code-text: #f8fafc;
+    --code-header-bg: #0f172a;
+
+    --pill-bg: #eef2ff;
+    --pill-text: #4338ca;
+    --pill-border: #c7d2fe;
+    --pill-hover-bg: #e0e7ff;
+
+    --modal-overlay: rgba(15, 23, 42, 0.6);
+    --modal-bg: #ffffff;
+
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.12);
+    --shadow-glow: 0 0 20px rgba(79, 70, 229, 0.3);
+
+    --scrollbar-track: #f1f5f9;
+    --scrollbar-thumb: #cbd5e1;
+    --scrollbar-thumb-hover: #94a3b8;
+}
+
+/* Dark Theme */
+:root[data-theme="dark"] {
+    --bg-main: #0b0f19;
+    --bg-surface: #111827;
+    --bg-surface-elevated: #1f2937;
+    --bg-surface-translucent: rgba(17, 24, 39, 0.88);
+
+    --header-bg: linear-gradient(135deg, #312e81 0%, #1e3a8a 50%, #0e7490 100%);
+    --header-text: #ffffff;
+
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --text-inverse: #0f172a;
+
+    --border-subtle: #1f2937;
+    --border-strong: #374151;
+
+    --bot-bubble-bg: #1e293b;
+    --bot-bubble-text: #f8fafc;
+    --bot-bubble-border: #334155;
+
+    --user-bubble-bg: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%);
+    --user-bubble-text: #ffffff;
+
+    --input-bg: #1e293b;
+    --input-border: #334155;
+    --input-focus-border: #6366f1;
+
+    --code-bg: #0b0f19;
+    --code-text: #f8fafc;
+    --code-header-bg: #020617;
+
+    --pill-bg: #1e293b;
+    --pill-text: #818cf8;
+    --pill-border: #334155;
+    --pill-hover-bg: #312e81;
+
+    --modal-overlay: rgba(0, 0, 0, 0.75);
+    --modal-bg: #111827;
+
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 14px 40px rgba(0, 0, 0, 0.6);
+    --shadow-glow: 0 0 25px rgba(99, 102, 241, 0.4);
+
+    --scrollbar-track: #111827;
+    --scrollbar-thumb: #334155;
+    --scrollbar-thumb-hover: #475569;
+}

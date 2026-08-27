@@ -1,0 +1,26 @@
+<!-- Chat Message Input Area -->
+<div class="input-area">
+    <div class="input-box-wrapper">
+        <input 
+            type="text" 
+            id="message-input" 
+            placeholder="Type a message or press '/' to focus..." 
+            maxlength="300" 
+            autocomplete="off"
+            aria-label="Chat input message"
+        >
+        <!-- Speech to Text Voice Button -->
+        <button id="voice-input-btn" class="voice-input-btn" title="Voice Input (Speech to Text)">
+            <i class="fa-solid fa-microphone"></i>
+        </button>
+    </div>
+    <button id="send-btn" class="send-btn" title="Send Message (Enter)">
+        <i class="fa-solid fa-paper-plane"></i>
+    </button>
+</div>
+
+<!-- Input Footer with Keyboard Hint & Character Counter -->
+<div class="input-footer">
+    <span>Tip: Press <kbd style="background:var(--pill-bg);padding:1px 4px;border-radius:4px;font-family:monospace;">Ctrl+K</kbd> to explore rules</span>
+    <span id="char-count">0/300</span>
+</div>

@@ -1,0 +1,36 @@
+<!-- Settings & Export Modal Dialog -->
+<div class="modal-overlay" id="settings-modal" role="dialog" aria-modal="true" aria-labelledby="settings-modal-title">
+    <div class="modal-container">
+        <div class="modal-header">
+            <h3 id="settings-modal-title">
+                <i class="fa-solid fa-sliders" style="color: var(--primary);"></i> Settings & Export
+            </h3>
+            <button class="modal-close-btn" id="settings-modal-close" title="Close Settings (Esc)">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="modal-body">
+            <!-- Export Options -->
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+                <label style="font-weight: 600; font-size: 0.85rem; color: var(--text-primary);">Export Conversation</label>
+                <div style="display: flex; gap: 10px;">
+                    <button id="export-chat-md" class="category-filter-btn active" style="flex:1; padding: 10px; text-align: center;">
+                        <i class="fa-solid fa-file-arrow-down"></i> Export Markdown (.md)
+                    </button>
+                    <button id="export-chat-json" class="category-filter-btn active" style="flex:1; padding: 10px; text-align: center;">
+                        <i class="fa-solid fa-file-code"></i> Export JSON (.json)
+                    </button>
+                </div>
+            </div>
+
+            <hr style="border: none; border-top: 1px solid var(--border-subtle); margin: 6px 0;">
+
+            <!-- Application Info -->
+            <div style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.6;">
+                <p><strong>RuleBot Version:</strong> 2.0.0 (Enterprise Architecture)</p>
+                <p><strong>Stack:</strong> Flask 3.0, Regex Rule Engine, NLP Intent Parsing, Web Speech API</p>
+                <p><strong>Session ID:</strong> <span style="font-family: monospace;" id="session-id-display">active</span></p>
+            </div>
+        </div>
+    </div>
+</div>

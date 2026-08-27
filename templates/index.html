@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block title %}RuleBot - Intelligent Rule-Based & NLP Chatbot Workspace{% endblock %}
+
+{% block content %}
+<div class="app-layout">
+    <!-- Modern Left Navigation Sidebar -->
+    {% include "components/sidebar.html" %}
+
+    <!-- Main Workspace Area -->
+    <div class="main-content-wrapper">
+        <div class="chatbot-container">
+            <!-- 1. Header Component with Mobile Hamburger -->
+            {% include "components/header.html" %}
+
+            <!-- 2. Chat Window Stream -->
+            {% include "components/chat_window.html" %}
+
+            <!-- 3. Suggestion Topics Bar -->
+            {% include "components/suggestions.html" %}
+
+            <!-- 4. Input Area & Voice Controls -->
+            {% include "components/input_area.html" %}
+
+            <!-- 5. Knowledge Rule Explorer Modal -->
+            {% include "components/rules_modal.html" %}
+
+            <!-- 6. Settings & Export Modal -->
+            {% include "components/settings_modal.html" %}
+        </div>
+    </div>
+</div>
+{% endblock %}

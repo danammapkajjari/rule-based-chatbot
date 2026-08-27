@@ -1,0 +1,360 @@
+{
+  "categories": [
+    {
+      "id": "greetings",
+      "name": "Greetings & Small Talk",
+      "description": "Standard greetings, mood checks, and casual conversation.",
+      "icon": "fa-solid fa-hand-wave",
+      "color": "#4f46e5"
+    },
+    {
+      "id": "bot_identity",
+      "name": "Bot Identity & Help",
+      "description": "Information about RuleBot's features, creators, and capabilities.",
+      "icon": "fa-solid fa-robot",
+      "color": "#06b6d4"
+    },
+    {
+      "id": "web_dev",
+      "name": "Web Development",
+      "description": "HTML, CSS, JavaScript, DOM, APIs, and Responsive Design.",
+      "icon": "fa-solid fa-code",
+      "color": "#10b981"
+    },
+    {
+      "id": "python_flask",
+      "name": "Python & Flask",
+      "description": "Python basics, Flask framework, Jinja2, Routing, and Virtualenvs.",
+      "icon": "fa-brands fa-python",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "cs_concepts",
+      "name": "Computer Science & BCA",
+      "description": "Data structures, algorithms, OOP concepts, DBMS, and Git.",
+      "icon": "fa-solid fa-graduation-cap",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "fun_easter_eggs",
+      "name": "Fun & Easter Eggs",
+      "description": "Jokes, compliments, and playful responses.",
+      "icon": "fa-solid fa-sparkles",
+      "color": "#ec4899"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule_greeting",
+      "category": "greetings",
+      "intent": "greeting",
+      "patterns": [
+        "\\b(hello|hi|hey|greetings|howdy|holla|namaste|bonjour|good\\s*(morning|afternoon|evening))\\b"
+      ],
+      "response": "Hello! 👋 I'm **RuleBot**, your intelligent rule-based companion. How can I assist you with coding or questions today?",
+      "confidence": 0.99,
+      "examples": ["Hello", "Hi there", "Good morning", "Hey RuleBot"],
+      "tags": ["greeting", "hello", "hi"],
+      "suggestions": ["What can you do?", "Tell me about Flask", "Explain HTML & CSS"]
+    },
+    {
+      "id": "rule_how_are_you",
+      "category": "greetings",
+      "intent": "smalltalk",
+      "patterns": [
+        "\\b(how are you|how('?s| is) it going|how are you doing|how do you do)\\b"
+      ],
+      "response": "I'm running at peak performance and ready to help! 🚀 How are you doing today?",
+      "confidence": 0.95,
+      "examples": ["How are you?", "How's it going?", "How are you doing?"],
+      "tags": ["status", "smalltalk"],
+      "suggestions": ["What are your features?", "Tell me a programming joke"]
+    },
+    {
+      "id": "rule_name",
+      "category": "bot_identity",
+      "intent": "identity_query",
+      "patterns": [
+        "\\b(what is your name|who are you|what should i call you|your name)\\b"
+      ],
+      "response": "My name is **RuleBot**! 🤖 I am a modular, rule-based conversational assistant built with Python Flask and modern web technologies.",
+      "confidence": 0.98,
+      "examples": ["What is your name?", "Who are you?", "Tell me your name"],
+      "tags": ["identity", "name"],
+      "suggestions": ["What can you do?", "Who created you?"]
+    },
+    {
+      "id": "rule_creator",
+      "category": "bot_identity",
+      "intent": "identity_query",
+      "patterns": [
+        "\\b(who created you|who made you|who built you|who is your author|developer|creator)\\b"
+      ],
+      "response": "I was designed and crafted as a clean, modular Python Flask showcase project demonstrating NLP intent parsing and regex-based dialogue management! ✨",
+      "confidence": 0.95,
+      "examples": ["Who created you?", "Who made this bot?"],
+      "tags": ["creator", "developer"],
+      "suggestions": ["What can you do?", "What are your features?"]
+    },
+    {
+      "id": "rule_capabilities",
+      "category": "bot_identity",
+      "intent": "help",
+      "patterns": [
+        "\\b(what can you do|help|capabilities|what do you do|how to use|commands)\\b"
+      ],
+      "response": "Here is what I can do for you:\n- 💡 **Answer Technical Questions**: Ask about HTML, CSS, JavaScript, Python, Flask, OOP, and Git.\n- 🎙️ **Voice Interaction**: Use speech-to-text and hear spoken answers.\n- 🌓 **Themes**: Toggle sleek Dark or Light themes.\n- 🔍 **Rule Explorer**: Explore all the knowledge rules in my system!\n- 🧠 **Context Memory**: Tell me your name, and I will remember it.",
+      "confidence": 0.98,
+      "examples": ["What can you do?", "Help me", "What are your capabilities?"],
+      "tags": ["help", "capabilities"],
+      "suggestions": ["Explore all rules", "Tell me about Python", "What is an API?"]
+    },
+    {
+      "id": "rule_features",
+      "category": "bot_identity",
+      "intent": "features_query",
+      "patterns": [
+        "\\b(what are your features|features|architecture|tech stack)\\b"
+      ],
+      "response": "### RuleBot Core Features\n1. **Modular Architecture**: Application Factory pattern with clean service/route decoupling.\n2. **Regex & NLP Engine**: Fast pattern matching, confidence scoring, and intent recognition.\n3. **Speech Integration**: Web Speech API for voice recognition & text-to-speech.\n4. **Session Memory**: Context retention for personalized conversation.\n5. **Hybrid AI Option**: Seamless Gemini API fallback for out-of-scope queries.",
+      "confidence": 0.96,
+      "examples": ["What are your features?", "Tell me about your architecture"],
+      "tags": ["features", "tech"],
+      "suggestions": ["Explain Flask", "How does the rule engine work?"]
+    },
+    {
+      "id": "rule_flask",
+      "category": "python_flask",
+      "intent": "tech_query",
+      "patterns": [
+        "\\b(flask|what is flask|tell me about flask|flask framework)\\b"
+      ],
+      "response": "**Flask** is a lightweight, flexible WSGI web application framework written in Python.\n\nKey advantages:\n- Minimalist and extensible core.\n- Built-in development server and debugger.\n- Jinja2 templating engine for dynamic HTML.\n- RESTful request dispatching and modular Blueprints.",
+      "confidence": 0.95,
+      "examples": ["Tell me about Flask", "What is Flask?", "Explain Flask"],
+      "tags": ["flask", "python", "backend"],
+      "suggestions": ["What is Jinja2?", "What is a REST API?", "What is WSGI?"]
+    },
+    {
+      "id": "rule_python",
+      "category": "python_flask",
+      "intent": "tech_query",
+      "patterns": [
+        "\\b(python|what is python|tell me about python|python language)\\b"
+      ],
+      "response": "**Python** is a high-level, interpreted, general-purpose programming language renowned for readability and syntax simplicity.\n\nIt is widely used in:\n- Web Backend Development (Flask, Django, FastAPI)\n- Artificial Intelligence & Machine Learning\n- Automation & Scripting\n- Data Science & Analytics",
+      "confidence": 0.95,
+      "examples": ["What is Python?", "Tell me about Python", "Why use Python?"],
+      "tags": ["python", "programming"],
+      "suggestions": ["What is Flask?", "What is OOP?"]
+    },
+    {
+      "id": "rule_jinja",
+      "category": "python_flask",
+      "intent": "tech_query",
+      "patterns": [
+        "\\b(jinja|jinja2|template engine|flask templates)\\b"
+      ],
+      "response": "**Jinja2** is a fast, expressive, and extensible templating engine for Python, commonly used with Flask.\n\nIt enables embedding Python-like logic into HTML using delimiters like `{{ variable }}` for output and `{% if condition %}` for control structures.",
+      "confidence": 0.94,
+      "examples": ["What is Jinja2?", "How do Flask templates work?"],
+      "tags": ["jinja", "flask", "templates"],
+      "suggestions": ["What is Flask?", "What is HTML?"]
+    },
+    {
+      "id": "rule_html",
+      "category": "web_dev",
+      "intent": "tech_query",
+      "patterns": [
+        "\\b(html|what is html|tell me about html|hypertext markup language)\\b"
+      ],
+      "response": "**HTML** (HyperText Markup Language) is the standard markup language used to structure content on the World Wide Web. It organizes text, links, images, tables, and semantic elements like `<header>`, `<main>`, `<article>`, and `<footer>`.",
+      "confidence": 0.95,
+      "examples": ["What is HTML?", "Tell me about HTML", "Explain HTML"],
+      "tags": ["html", "web", "frontend"],
+      "suggestions": ["What is CSS?", "What is JavaScript?"]
+    },
+    {
+      "id": "rule_css",
+      "category": "web_dev",
+      "intent": "tech_query",
+      "patterns": [
+        "\\b(css|what is css|tell me about css|cascading style sheets|css3)\\b"
+      ],
+      "response": "**CSS** (Cascading Style Sheets) controls the visual presentation, layout, typography, and responsive aesthetics of web pages.\n\nKey features include CSS Grid, Flexbox, CSS Custom Properties (Variables), and smooth animations.",
+      "confidence": 0.95,
+      "examples": ["What is CSS?", "Tell me about CSS", "CSS flexbox"],
+      "tags": ["css", "styling", "frontend"],
+      "suggestions": ["What is HTML?", "What is JavaScript?"]
+    },
+    {
+      "id": "rule_javascript",
+      "category": "web_dev",
+      "intent": "tech_query",
+      "patterns": [
+        "\\b(javascript|js|what is javascript|what is js|tell me about javascript)\\b"
+      ],
+      "response": "**JavaScript** (JS) is a high-level, dynamic programming language that powers interactive behavior, asynchronous network requests (`fetch`), and client-side logic on modern web pages.",
+      "confidence": 0.95,
+      "examples": ["What is JavaScript?", "Tell me about JS", "Why learn JavaScript?"],
+      "tags": ["javascript", "frontend", "web"],
+      "suggestions": ["What is the DOM?", "What is an API?"]
+    },
+    {
+      "id": "rule_dom",
+      "category": "web_dev",
+      "intent": "tech_query",
+      "patterns": [
+        "\\b(dom|document object model|what is dom)\\b"
+      ],
+      "response": "The **DOM (Document Object Model)** is a tree-like object representation of the HTML document created by the browser. JavaScript uses the DOM API (e.g. `document.getElementById`) to dynamically manipulate HTML structure, styles, and events.",
+      "confidence": 0.95,
+      "examples": ["What is DOM?", "Explain Document Object Model"],
+      "tags": ["dom", "javascript", "web"],
+      "suggestions": ["What is JavaScript?", "What is HTML?"]
+    },
+    {
+      "id": "rule_api",
+      "category": "web_dev",
+      "intent": "tech_query",
+      "patterns": [
+        "\\b(api|rest api|what is an api|what is api|restful api)\\b"
+      ],
+      "response": "An **API (Application Programming Interface)** allows two software systems to communicate. A **RESTful API** uses standard HTTP methods (`GET`, `POST`, `PUT`, `DELETE`) with JSON payloads to exchange data between frontend clients and backend servers.",
+      "confidence": 0.95,
+      "examples": ["What is an API?", "Explain REST APIs", "How do APIs work?"],
+      "tags": ["api", "rest", "backend"],
+      "suggestions": ["What is Flask?", "What is JSON?"]
+    },
+    {
+      "id": "rule_json",
+      "category": "web_dev",
+      "intent": "tech_query",
+      "patterns": [
+        "\\b(json|what is json|javascript object notation)\\b"
+      ],
+      "response": "**JSON (JavaScript Object Notation)** is a lightweight, human-readable data-interchange format. It is universally supported across programming languages and is the primary format for modern web APIs.",
+      "confidence": 0.95,
+      "examples": ["What is JSON?", "Explain JSON format"],
+      "tags": ["json", "data", "web"],
+      "suggestions": ["What is an API?", "What is JavaScript?"]
+    },
+    {
+      "id": "rule_oop",
+      "category": "cs_concepts",
+      "intent": "cs_query",
+      "patterns": [
+        "\\b(oop|oops|object oriented programming|what is oop)\\b"
+      ],
+      "response": "**Object-Oriented Programming (OOP)** organizes software design around data/objects rather than functions.\n\nThe 4 Core Pillars of OOP:\n1. **Encapsulation**: Bundling data and methods into a single unit.\n2. **Abstraction**: Hiding complex internal logic.\n3. **Inheritance**: Deriving new classes from existing ones.\n4. **Polymorphism**: Ability for different classes to share the same interface.",
+      "confidence": 0.96,
+      "examples": ["What is OOP?", "Explain 4 pillars of OOP", "What is Object-Oriented Programming?"],
+      "tags": ["oop", "programming", "cs"],
+      "suggestions": ["What is an Algorithm?", "What is Git?"]
+    },
+    {
+      "id": "rule_git",
+      "category": "cs_concepts",
+      "intent": "cs_query",
+      "patterns": [
+        "\\b(git|github|version control|what is git)\\b"
+      ],
+      "response": "**Git** is a distributed version control system designed to track changes in source code over time and coordinate work among software developers. **GitHub** is a cloud platform for hosting and collaborating on Git repositories.",
+      "confidence": 0.95,
+      "examples": ["What is Git?", "Explain GitHub", "What is version control?"],
+      "tags": ["git", "github", "vcs"],
+      "suggestions": ["What is OOP?", "What is Python?"]
+    },
+    {
+      "id": "rule_algorithm",
+      "category": "cs_concepts",
+      "intent": "cs_query",
+      "patterns": [
+        "\\b(algorithm|data structure|dsa|what is an algorithm)\\b"
+      ],
+      "response": "An **Algorithm** is a well-defined, step-by-step procedure or set of rules for solving a computational problem. **Data Structures** (like Arrays, Linked Lists, Stacks, Queues, Trees, and Graphs) organize and store data efficiently in memory.",
+      "confidence": 0.94,
+      "examples": ["What is an algorithm?", "What are data structures?", "Explain DSA"],
+      "tags": ["dsa", "algorithms", "cs"],
+      "suggestions": ["What is OOP?", "What is Python?"]
+    },
+    {
+      "id": "rule_database",
+      "category": "cs_concepts",
+      "intent": "cs_query",
+      "patterns": [
+        "\\b(database|dbms|sql|nosql|what is a database)\\b"
+      ],
+      "response": "A **Database** is an organized collection of structured data.\n- **SQL / Relational DBs** (MySQL, PostgreSQL, SQLite): Use tables with schemas and structured query language.\n- **NoSQL DBs** (MongoDB, Redis): Use document or key-value stores for unstructured/flexible data.",
+      "confidence": 0.95,
+      "examples": ["What is a database?", "SQL vs NoSQL", "Explain DBMS"],
+      "tags": ["dbms", "sql", "database"],
+      "suggestions": ["What is an API?", "What is Python?"]
+    },
+    {
+      "id": "rule_nlp",
+      "category": "cs_concepts",
+      "intent": "tech_query",
+      "patterns": [
+        "\\b(nlp|natural language processing|regex|regular expression|rule-based)\\b"
+      ],
+      "response": "**Natural Language Processing (NLP)** enables computers to understand human language. In **Rule-Based Chatbots**, pattern matching (via Regular Expressions) and intent detectors map user utterances to predefined knowledge bases with high speed and deterministic accuracy.",
+      "confidence": 0.95,
+      "examples": ["What is NLP?", "How do rule-based bots work?", "What is Regex?"],
+      "tags": ["nlp", "regex", "ai"],
+      "suggestions": ["What are your features?", "What is Python?"]
+    },
+    {
+      "id": "rule_joke",
+      "category": "fun_easter_eggs",
+      "intent": "fun",
+      "patterns": [
+        "\\b(joke|tell me a joke|funny|make me laugh)\\b"
+      ],
+      "response": "Why do programmers prefer dark mode? 🕶️\n...Because light attracts bugs! 🐛😄",
+      "confidence": 0.98,
+      "examples": ["Tell me a joke", "Make me laugh", "Know any programming jokes?"],
+      "tags": ["joke", "humor", "fun"],
+      "suggestions": ["Tell another joke", "What can you do?"]
+    },
+    {
+      "id": "rule_joke_two",
+      "category": "fun_easter_eggs",
+      "intent": "fun",
+      "patterns": [
+        "\\b(another joke|more jokes|one more joke)\\b"
+      ],
+      "response": "There are only `10` types of people in the world: those who understand binary, and those who don't! 💻🔢",
+      "confidence": 0.98,
+      "examples": ["Tell another joke", "More jokes"],
+      "tags": ["joke", "fun"],
+      "suggestions": ["What is Python?", "What can you do?"]
+    },
+    {
+      "id": "rule_thanks",
+      "category": "greetings",
+      "intent": "gratitude",
+      "patterns": [
+        "\\b(thank you|thanks|thx|appreciate it|thank you very much|many thanks)\\b"
+      ],
+      "response": "You're very welcome! 😊 Always happy to help. Let me know if you need anything else.",
+      "confidence": 0.98,
+      "examples": ["Thank you", "Thanks a lot", "Appreciate it"],
+      "tags": ["gratitude", "thanks"],
+      "suggestions": ["What can you do?", "Tell me about JavaScript"]
+    },
+    {
+      "id": "rule_bye",
+      "category": "greetings",
+      "intent": "farewell",
+      "patterns": [
+        "\\b(bye|goodbye|see you|cya|take care|farewell|exit|quit)\\b"
+      ],
+      "response": "Goodbye! 👋 It was a pleasure chatting with you. Have a productive and fantastic day!",
+      "confidence": 0.98,
+      "examples": ["Bye", "Goodbye", "See you later"],
+      "tags": ["farewell", "bye"],
+      "suggestions": ["Hello"]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "general_fallbacks": [
+    "I'm not quite sure about that yet. 🤔 Try asking about **Flask**, **HTML**, **CSS**, **JavaScript**, **Python**, **OOP**, or explore my **Rule Explorer** above!",
+    "That's outside my current rule database, but I'm constantly learning! 💡 Feel free to try one of the suggested questions below.",
+    "Hmm, I didn't catch a matching pattern for that. You can type **'help'** or **'what can you do'** to see my capabilities!"
+  ],
+  "low_confidence_fallbacks": [
+    "I might have misunderstood your question. Could you rephrase it or check the suggested topics?",
+    "I'm not 100% sure what you mean. Here are some topics I can answer:"
+  ],
+  "default_suggestions": [
+    "What can you do?",
+    "Tell me about Flask",
+    "Explain HTML & CSS",
+    "What is JavaScript?",
+    "What is OOP?",
+    "Tell me a joke"
+  ]
+}

@@ -1,0 +1,42 @@
+<!-- Chatbot App Header -->
+<header class="chatbot-header">
+    <div class="header-left">
+        <!-- Mobile Menu Toggle Button (Visible on mobile/tablet screens) -->
+        <button id="mobile-menu-toggle" class="icon-btn mobile-menu-btn" title="Open Navigation Menu" aria-label="Open Navigation Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="bot-avatar-wrapper">
+            <img src="{{ url_for('static', filename='img/bot-avatar.svg') }}" alt="RuleBot Avatar" class="bot-avatar-img">
+            <span class="status-badge" title="Status: Online & Ready"></span>
+        </div>
+        <div class="bot-info">
+            <h1>RuleBot</h1>
+            <span class="bot-subtitle">
+                <i class="fa-solid fa-sparkles" style="color: #67e8f9; font-size: 0.7rem;"></i> Rule-Based + NLP
+            </span>
+        </div>
+    </div>
+    <div class="header-actions">
+        <!-- Rule Explorer Button -->
+        <button id="rule-explorer-btn" class="icon-btn" title="Explore Knowledge Rules (Ctrl+K)">
+            <i class="fa-solid fa-book-bookmark"></i>
+        </button>
+        <!-- TTS Voice Audio Toggle -->
+        <button id="tts-toggle-btn" class="icon-btn" title="Toggle Voice Output Speech">
+            <i class="fa-solid fa-volume-xmark"></i>
+        </button>
+        <!-- Dark/Light Theme Toggle -->
+        <button id="theme-toggle" class="icon-btn" title="Toggle Dark/Light Mode">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+        <!-- Settings & Export Button -->
+        <button id="settings-btn" class="icon-btn" title="Chat Settings & Export">
+            <i class="fa-solid fa-gear"></i>
+        </button>
+        <!-- Clear Chat History -->
+        <button id="clear-chat" class="icon-btn" title="Clear Conversation">
+            <i class="fa-solid fa-trash-can"></i>
+        </button>
+    </div>
+</header>
